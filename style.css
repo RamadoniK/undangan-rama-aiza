@@ -637,3 +637,42 @@ body.scroll-locked {
   -webkit-backdrop-filter:none !important;
   backdrop-filter:none !important;
 }
+
+
+/* Tahap 2: tempatkan ornamen bunga pada sudut kanvas, bukan di area teks */
+.cover-florals{
+  position:absolute;
+  inset:0 !important;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:4;
+}
+.cover-florals img{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100% !important;
+  height:100% !important;
+  max-width:none;
+  max-height:none;
+  object-fit:cover !important;
+  object-position:center center !important;
+  transform:none !important;
+  margin:0 !important;
+}
+@media(max-width:600px){
+  .cover-florals{
+    inset:0 !important;
+    width:100vw;
+    height:100%;
+  }
+  .cover-florals img{
+    width:100% !important;
+    height:100% !important;
+    object-fit:cover !important;
+    object-position:center center !important;
+    transform:none !important;
+  }
+}
