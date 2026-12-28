@@ -91,3 +91,7 @@ body.scroll-locked {
   height: 100%;
   touch-action: none;
 }
+
+
+/* Tampilkan hanya resepsi sesuai parameter versi undangan */
+.reception-card[hidden] { display: none !important; }
