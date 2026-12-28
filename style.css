@@ -1424,3 +1424,27 @@ body.scroll-locked {
   .family-person{padding:12px 10px}
   .family-parent{font-size:14px;line-height:1.75}
 }
+
+
+/* Nama mempelai: gelar melekat pada nama, tanda & menjadi pemisah. */
+.couple-signature{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  justify-content:center;
+  column-gap:.38em;
+  row-gap:4px;
+}
+.couple-name{white-space:nowrap}
+.couple-separator{flex:0 0 auto}
+@media(max-width:600px){
+  .couple-signature{
+    flex-direction:column;
+    align-items:center;
+    gap:2px;
+    font-size:clamp(17px,5.2vw,23px) !important;
+    line-height:1.4;
+  }
+  .couple-name{white-space:nowrap}
+  .couple-separator{font-size:.85em;line-height:1.1}
+}
