@@ -351,3 +351,56 @@ body.scroll-locked {
   .cover-content .guest-note{margin-top:5px}
   .cover-content .button-primary{margin-top:7px;min-height:38px;padding:9px 22px}
 }
+
+
+/* Smartphone: susun ulang sampul agar tombol langsung terlihat */
+@media (max-width:600px){
+  .cover{
+    height:100vh;
+    height:100dvh;
+    min-height:0;
+    padding:8px 8px 24px;
+    overflow:hidden;
+  }
+  .cover-content{
+    width:min(100%,440px);
+    max-height:calc(100dvh - 38px);
+    max-height:calc(100svh - 38px);
+    min-height:0 !important;
+    padding:15px 18px 18px;
+    overflow-y:auto;
+    justify-content:center;
+    gap:0;
+  }
+  .cover-content .eyebrow{font-size:9px;letter-spacing:.25em}
+  .cover-content .ornament-line{margin:7px 0 4px;font-size:13px}
+  .cover-content .ornament-line span{width:30px}
+  .cover-content .script-name{font-size:clamp(43px,11vw,58px);line-height:.9}
+  .cover-content .ampersand{font-size:19px;margin:1px 0}
+  .cover-content .ornament-line.lower{margin:6px 0 4px}
+  .cover-content .cover-date{font-size:10px;letter-spacing:.14em}
+  .cover-content .cover-intro{font-size:11px;line-height:1.42;margin-top:8px;max-width:270px}
+  .cover-content .guest-note{font-size:10px;line-height:1.35;margin-top:7px}
+  .cover-content .guest-note strong{font-size:12px}
+  .cover-content .button-primary{
+    display:inline-flex;
+    align-self:center;
+    margin-top:10px;
+    min-height:44px;
+    padding:11px 22px;
+    font-size:10px;
+    position:relative;
+    z-index:12;
+    flex-shrink:0;
+  }
+  .cover-bottom-note{bottom:7px;font-size:7px}
+}
+@media (max-width:600px) and (max-height:700px){
+  .cover-content{padding:10px 16px 12px}
+  .cover-content .script-name{font-size:42px}
+  .cover-content .ornament-line{margin:5px 0 3px}
+  .cover-content .ornament-line.lower{margin:4px 0 3px}
+  .cover-content .cover-intro{margin-top:6px;font-size:10px;line-height:1.35}
+  .cover-content .guest-note{margin-top:5px}
+  .cover-content .button-primary{margin-top:7px;min-height:42px}
+}
