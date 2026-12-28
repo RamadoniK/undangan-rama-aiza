@@ -38,6 +38,8 @@ openButton?.addEventListener("click", () => {
 // Efek gerak dekorasi saat halaman digulir (parallax ringan)
 const cover = document.querySelector(".cover");
 const coverArt = document.querySelector(".cover-art");
+const houseLayer = document.querySelector(".cover-house");
+const plantLayer = document.querySelector(".cover-plants");
 const cloudLayer = document.querySelector(".cover-clouds");
 const floralLayer = document.querySelector(".cover-florals");
 const frameLayer = document.querySelector(".cover-frame");
@@ -47,6 +49,8 @@ function updateParallax() {
   const scrollY = window.scrollY || window.pageYOffset;
   if (cover && scrollY < cover.offsetHeight + 100) {
     if (coverArt) coverArt.style.transform = `translate3d(0, ${scrollY * 0.16}px, 0) scale(1.04)`;
+    if (houseLayer) houseLayer.style.transform = `translate3d(0, ${scrollY * -0.035}px, 0)`;
+    if (plantLayer) plantLayer.style.transform = `translate3d(0, ${scrollY * -0.075}px, 0)`;
     if (cloudLayer) cloudLayer.style.transform = `translate3d(0, ${scrollY * -0.10}px, 0)`;
     if (floralLayer) floralLayer.style.transform = `translate3d(0, ${scrollY * -0.06}px, 0)`;
     if (frameLayer) frameLayer.style.transform = `translate3d(0, ${scrollY * -0.025}px, 0)`;
