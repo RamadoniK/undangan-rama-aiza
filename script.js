@@ -33,6 +33,54 @@ openButton?.addEventListener("click", () => {
   }
 });
 
+
+
+// Efek gerak dekorasi saat halaman digulir (parallax ringan)
+const cover = document.querySelector(".cover");
+const coverArt = document.querySelector(".cover-art");
+const cloudLayer = document.querySelector(".cover-clouds");
+const floralLayer = document.querySelector(".cover-florals");
+const frameLayer = document.querySelector(".cover-frame");
+let scrollTicking = false;
+
+function updateParallax() {
+  const scrollY = window.scrollY || window.pageYOffset;
+  if (cover && scrollY < cover.offsetHeight + 100) {
+    if (coverArt) coverArt.style.transform = `translate3d(0, ${scrollY * 0.16}px, 0) scale(1.04)`;
+    if (cloudLayer) cloudLayer.style.transform = `translate3d(0, ${scrollY * -0.10}px, 0)`;
+    if (floralLayer) floralLayer.style.transform = `translate3d(0, ${scrollY * -0.06}px, 0)`;
+    if (frameLayer) frameLayer.style.transform = `translate3d(0, ${scrollY * -0.025}px, 0)`;
+  }
+  scrollTicking = false;
+}
+window.addEventListener("scroll", () => {
+  if (!scrollTicking) {
+    window.requestAnimationFrame(updateParallax);
+    scrollTicking = true;
+  }
+}, { passive: true });
+updateParallax();
+
+// Konten muncul lembut ketika memasuki area pandang
+const revealTargets = document.querySelectorAll(
+  ".welcome .section-inner, .countdown-section .section-inner, .events .section-inner, .event-card, .location-section .section-inner, .gift-section .section-inner, .gift-card, .footer > *"
+);
+revealTargets.forEach((item) => item.classList.add("scroll-reveal"));
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+  revealTargets.forEach((item) => revealObserver.observe(item));
+} else {
+  revealTargets.forEach((item) => item.classList.add("is-visible"));
+}
+
 const weddingDate = new Date("2027-03-29T09:00:00+07:00").getTime();
 const countdownIds = ["days", "hours", "minutes", "seconds"];
 function updateCountdown() {
