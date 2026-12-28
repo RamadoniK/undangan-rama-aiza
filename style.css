@@ -1141,3 +1141,62 @@ body.scroll-locked {
     transition:none;
   }
 }
+
+
+/* Mobile visibility pass: dekor section dibuat lebih besar, masuk ke kanvas,
+   dan kontrasnya dinaikkan agar tetap terlihat pada layar sempit. */
+@media(max-width:600px){
+  .welcome:before,.welcome:after,
+  .events:before,.events:after,
+  .location-section:before,.location-section:after,
+  .gift-section:before,.gift-section:after{
+    display:block !important;
+    width:clamp(185px,54vw,245px) !important;
+    height:auto !important;
+    aspect-ratio:1 / 1 !important;
+    background-image:url("assets/aset_grafis_v2/tanaman_pojok_kuning.png") !important;
+    background-repeat:no-repeat !important;
+    background-size:contain !important;
+    opacity:.42 !important;
+  }
+  .welcome:before{top:-16px !important;left:-18px !important}
+  .welcome:after{right:-18px !important;bottom:-16px !important}
+  .events:before{top:-14px !important;right:-18px !important}
+  .events:after{bottom:-16px !important;left:-18px !important}
+  .location-section:before{top:-16px !important;left:-18px !important}
+  .location-section:after{right:-18px !important;bottom:-16px !important}
+  .gift-section:before{top:-16px !important;left:-18px !important}
+  .gift-section:after{right:-18px !important;bottom:-16px !important}
+
+  /* Ornamen kecil juga muncul di area kartu acara dan kartu hadiah. */
+  .event-card:before{
+    z-index:0 !important;
+    width:132px !important;height:132px !important;
+    right:-16px !important;bottom:-18px !important;
+    opacity:.28 !important;
+  }
+  .event-card > *{position:relative;z-index:1}
+  .gift-card:before,.gift-card:after{
+    width:96px !important;height:96px !important;
+    opacity:.34 !important;
+  }
+
+  /* Countdown: motif floral menggantikan lingkaran yang sebelumnya terlalu samar. */
+  .countdown-section:before,.countdown-section:after{
+    width:clamp(170px,48vw,220px) !important;
+    height:clamp(170px,48vw,220px) !important;
+    border:0 !important;
+    border-radius:0 !important;
+    background:url("assets/aset_grafis_v2/tanaman_pojok_kuning.png") center/contain no-repeat !important;
+    opacity:.30 !important;
+  }
+  .countdown-section:before{left:-46px !important;top:-36px !important}
+  .countdown-section:after{right:-46px !important;bottom:-36px !important;transform:rotate(180deg)}
+
+  /* Rumah Gadang penutup dibuat lebih lebar agar terbaca di ponsel. */
+  .footer:after{
+    height:190px !important;
+    background-size:auto 100% !important;
+    opacity:.48 !important;
+  }
+}
