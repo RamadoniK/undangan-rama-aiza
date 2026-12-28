@@ -569,3 +569,52 @@ body.scroll-locked {
   .cover-frame img{transform:scale(1.20)}
   .cover-florals img{transform:scale(1.16)}
 }
+
+
+/* --- Koreksi mobile lanjutan: panel teks nyaris bening, ornamen tidak diregangkan --- */
+@media (max-width:600px){
+  .cover-content{
+    background:transparent !important;
+    -webkit-backdrop-filter:none !important;
+    backdrop-filter:none !important;
+  }
+  .cover-content:before{
+    background:rgba(255,253,246,.10) !important;
+    -webkit-backdrop-filter:none !important;
+    backdrop-filter:none !important;
+  }
+  .cover-content:after{
+    background:transparent !important;
+  }
+
+  /* Bunga pojok memakai tinggi otomatis berdasarkan rasio asli PNG.
+     Tidak lagi dipaksa memenuhi lebar dan tinggi layar sekaligus. */
+  .cover-florals{
+    inset:0 !important;
+    overflow:hidden;
+  }
+  .cover-florals img{
+    position:absolute;
+    left:50%;
+    top:50%;
+    display:block;
+    width:100% !important;
+    height:auto !important;
+    max-width:none;
+    max-height:100%;
+    object-fit:contain !important;
+    object-position:center center;
+    transform:translate(-50%,-50%) !important;
+    transform-origin:center center;
+  }
+  .cover-frame img{
+    width:100% !important;
+    height:100% !important;
+    object-fit:contain !important;
+    transform:scale(1.08) !important;
+  }
+}
+@media (max-width:380px){
+  .cover-content:before{background:rgba(255,253,246,.07) !important}
+  .cover-frame img{transform:scale(1.12) !important}
+}
