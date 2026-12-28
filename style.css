@@ -507,3 +507,30 @@ body.scroll-locked {
     background:rgba(255,253,246,.76) !important;
   }
 }
+
+
+/* Revisi lapisan cover: panel teks berada di belakang dekor bunga */
+.cover-content{
+  position:relative;
+  z-index:auto !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+}
+.cover-content:before{
+  z-index:1;
+  background:rgba(255,253,246,.30);
+  -webkit-backdrop-filter:blur(1px);
+  backdrop-filter:blur(1px);
+}
+.cover-content:after{
+  z-index:2;
+}
+.cover-content > *{
+  position:relative;
+  z-index:7;
+}
+@media(max-width:600px){
+  .cover-content:before{background:rgba(255,253,246,.36)}
+}
