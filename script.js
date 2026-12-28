@@ -12,13 +12,15 @@ const eventAddress = document.getElementById("eventAddress");
 const directionsLink = document.getElementById("directionsLink");
 
 if (invitationVersion === "parit") {
-  const paritMapsUrl = "https://goo.gl/maps/usC7Y3h5DWr4yRbP7";
+  // Koordinat lokasi: 0°36'14.90"S, 100°15'31.61"E
+  const paritCoordinates = "-0.60413889,100.25878056";
+  const paritDirectionsUrl = "https://www.google.com/maps/dir/?api=1&destination=-0.60413889%2C100.25878056";
   if (eventMap) {
-    eventMap.src = "https://www.google.com/maps?q=Parit+Pontong,+Toboh+Ketek,+Padang+Pariaman&output=embed";
+    eventMap.src = "https://www.google.com/maps?q=-0.60413889,100.25878056&z=17&output=embed";
     eventMap.title = "Peta lokasi resepsi Parit Pontong, Toboh Ketek";
   }
   if (eventAddress) eventAddress.innerHTML = "Parit Pontong<br>Toboh Ketek, Kabupaten Padang Pariaman, Sumatera Barat.";
-  if (directionsLink) directionsLink.href = paritMapsUrl;
+  if (directionsLink) directionsLink.href = paritDirectionsUrl;
 }
 
 const openButton = document.getElementById("openInvitation");
