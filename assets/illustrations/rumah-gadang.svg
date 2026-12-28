@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800"><defs><linearGradient id="r" x2="0" y2="1"><stop stop-color="#416786"/><stop offset="1" stop-color="#173653"/></linearGradient><linearGradient id="w" x2="0" y2="1"><stop stop-color="#f0dfbd"/><stop offset="1" stop-color="#c69a68"/></linearGradient></defs><ellipse cx="625" cy="1510" rx="500" ry="76" fill="#203b3b" opacity=".32"/><path d="M760 925 1005 830 1030 1205 775 1295Z" fill="#b78c63" stroke="#183653" stroke-width="13"/><path d="M205 1010 770 875 780 1280 205 1415Z" fill="url(#w)" stroke="#173653" stroke-width="15"/><path d="M205 1010 770 875 770 940 205 1075Z" fill="#b7835d"/><path d="M155 1000 280 795 328 970 420 655 466 940 585 555 625 905 750 440 770 875 890 555 930 865 1040 735 1010 930 770 1000Z" fill="url(#r)" stroke="#173653" stroke-width="16" stroke-linejoin="round"/><path d="M155 1000 280 795 328 970 420 655 466 940 585 555 625 905 750 440 770 875 890 555 930 865 1040 735" fill="none" stroke="#d8bd87" stroke-width="11" stroke-linejoin="round"/><path d="M182 1018 770 892 1030 795" fill="none" stroke="#142f50" stroke-width="29" stroke-linecap="round"/><path d="M210 1050 770 920 1010 832" fill="none" stroke="#e7d3a8" stroke-width="15"/><g fill="#294c69" stroke="#f4e4c5" stroke-width="9"><path d="M278 1110 350 1093 350 1240 278 1257Z"/><path d="M400 1081 472 1064 472 1212 400 1229Z"/><path d="M522 1052 594 1035 594 1183 522 1200Z"/><path d="M644 1023 716 1006 716 1154 644 1171Z"/></g><g stroke="#e5cf9e" stroke-width="6"><path d="M314 1102v146M436 1073v146M558 1044v146M680 1015v146"/></g><path d="M485 1210 565 1191 565 1370 485 1389Z" fill="#173653" stroke="#f0d9ad" stroke-width="9"/><g stroke="#29475b" stroke-width="11" fill="#b88c62"><path d="M250 1398v95M365 1372v121M485 1344v149M610 1315v178M735 1287v206M850 1270v205M960 1235v240"/></g><path d="M235 1460 970 1300M235 1490 970 1330" fill="none" stroke="#d8c29a" stroke-width="15"/><path d="M475 1388 590 1360 642 1422 525 1450Z" fill="#dfcba5" stroke="#24435c" stroke-width="8"/><path d="M495 1420 615 1390 667 1452 545 1482Z" fill="#b99a70" stroke="#24435c" stroke-width="8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" role="img" aria-label="Rumah Gadang Minangkabau dengan gonjong ramping">
+<defs>
+ <linearGradient id="roof" x2="0" y2="1"><stop stop-color="#527895"/><stop offset="1" stop-color="#183b5b"/></linearGradient>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f7e9cc"/><stop offset="1" stop-color="#d5b486"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#bd9366"/><stop offset="1" stop-color="#80583f"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<!-- soft contact shadow on the land -->
+<ellipse cx="600" cy="1480" rx="330" ry="48" fill="#203c3b" opacity=".24" filter="url(#shadow)"/>
+<!-- stilt structure -->
+<g stroke="#725b46" stroke-width="13" stroke-linecap="round">
+ <path d="M365 1160v285M465 1145v300M565 1128v317M665 1110v335M765 1090v355M850 1068v375"/>
+</g>
+<g stroke="#d8bd91" stroke-width="13" fill="none"><path d="M340 1390 870 1288M340 1440 870 1338"/></g>
+<!-- side wall gives a restrained three-quarter view -->
+<path d="M750 855 900 815 910 1150 755 1190Z" fill="#b98961" stroke="#23445d" stroke-width="9"/>
+<path d="M770 900 885 870 890 925 770 957Z" fill="#ead6b3"/>
+<!-- main front wall -->
+<path d="M300 900 755 855 755 1190 300 1235Z" fill="url(#wall)" stroke="#23445d" stroke-width="11" stroke-linejoin="round"/>
+<path d="M300 900 755 855 755 900 300 945Z" fill="#b98760"/>
+<!-- roof body -->
+<path d="M260 905
+ C285 850 315 790 345 745
+ C365 800 378 850 390 895
+ C410 800 440 690 470 610
+ C495 720 510 815 520 870
+ C545 750 585 620 620 525
+ C650 650 670 790 680 850
+ C710 735 750 640 785 580
+ C805 700 820 795 825 835
+ L920 800 L755 900 L300 950Z"
+ fill="url(#roof)" stroke="#173754" stroke-width="13" stroke-linejoin="round"/>
+<!-- signature slender curved gonjong tips -->
+<g fill="none" stroke="#d9bd83" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M345 745 Q330 700 355 655 Q372 625 360 590"/>
+ <path d="M470 610 Q450 555 480 505 Q500 470 486 430"/>
+ <path d="M620 525 Q598 465 630 405 Q650 370 638 325"/>
+ <path d="M785 580 Q770 525 798 475 Q820 440 806 402"/>
+</g>
+<path d="M275 912 755 866 915 812" fill="none" stroke="#e0c58e" stroke-width="12"/>
+<path d="M290 940 755 895 900 850" fill="none" stroke="#183957" stroke-width="8"/>
+<!-- carved fascia panels -->
+<g fill="none" stroke="#d9bd8b" stroke-width="5">
+ <path d="M310 955 745 912M315 972 745 929"/>
+ <path d="M330 958l18 10 18-14 18 10 18-14 18 10 18-14 18 10 18-14 18 10 18-14 18 10 18-14 18 10 18-14 18 10"/>
+</g>
+<!-- windows with traditional shutters -->
+<g fill="#244a67" stroke="#f5e5c7" stroke-width="8">
+ <rect x="345" y="1000" width="62" height="112" rx="3"/>
+ <rect x="445" y="990" width="62" height="112" rx="3"/>
+ <rect x="545" y="980" width="62" height="112" rx="3"/>
+ <rect x="645" y="970" width="62" height="112" rx="3"/>
+</g>
+<g stroke="#d9bd8b" stroke-width="5" fill="none">
+ <path d="M376 1000v112M345 1055h62M476 990v112M445 1046h62M576 980v112M545 1036h62M676 970v112M645 1026h62"/>
+</g>
+<!-- central door -->
+<rect x="500" y="1090" width="72" height="142" fill="#23435e" stroke="#f0dfbf" stroke-width="8"/>
+<path d="M536 1095v132" stroke="#d6b77f" stroke-width="5"/>
+<circle cx="554" cy="1165" r="5" fill="#e5cf9e"/>
+<!-- entrance stairs connect the raised house to ground -->
+<path d="M490 1225 580 1217 620 1295 525 1304Z" fill="#d9c29a" stroke="#31516a" stroke-width="8"/>
+<path d="M505 1260 595 1252 635 1328 540 1337Z" fill="#b99a70" stroke="#31516a" stroke-width="8"/>
+<path d="M520 1295 610 1287 650 1363 555 1372Z" fill="#d9c29a" stroke="#31516a" stroke-width="8"/>
+<!-- carved side fascia and roof edge -->
+<path d="M755 900 900 850 906 875 755 930" fill="#d2b27d" stroke="#24445e" stroke-width="6"/>
+<g fill="none" stroke="#e9d5ad" stroke-width="4"><path d="M780 912l24-12 24 5 24-18 24 4M780 930l24-12 24 5 24-18 24 4"/></g>
+</svg>
