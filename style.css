@@ -676,3 +676,36 @@ body.scroll-locked {
     transform:none !important;
   }
 }
+
+
+/* Panel tipis untuk keterbacaan: berada di belakang teks dan ornamen bunga */
+.cover-content{
+  position:relative;
+  background:transparent !important;
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+  box-shadow:none !important;
+}
+.cover-content:before{
+  z-index:2 !important;
+  background:rgba(255,253,246,.20) !important;
+  -webkit-backdrop-filter:blur(2px);
+  backdrop-filter:blur(2px);
+  pointer-events:none;
+}
+.cover-content:after{
+  z-index:3 !important;
+  pointer-events:none;
+}
+.cover-content > *{
+  position:relative;
+  z-index:7;
+}
+.cover-florals{z-index:4 !important}
+@media(max-width:600px){
+  .cover-content:before{
+    background:rgba(255,253,246,.18) !important;
+    -webkit-backdrop-filter:blur(1px);
+    backdrop-filter:blur(1px);
+  }
+}
