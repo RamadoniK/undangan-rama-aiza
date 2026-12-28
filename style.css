@@ -884,3 +884,76 @@ body.scroll-locked {
     line-height:1.9;
   }
 }
+
+
+/* Dekor bagian dalam 02: countdown navy dengan aksen botanical emas */
+.countdown-section{
+  isolation:isolate;
+  background:
+    radial-gradient(ellipse at 50% 45%,rgba(54,91,124,.55),transparent 62%),
+    linear-gradient(135deg,#142f50 0%,#1d4265 52%,#284f75 100%) !important;
+}
+.countdown-section:before,
+.countdown-section:after{
+  z-index:0;
+  width:clamp(190px,28vw,310px);
+  height:clamp(190px,28vw,310px);
+  border:1px solid rgba(231,214,173,.24);
+  border-radius:50%;
+}
+.countdown-section:before{
+  left:-155px;
+  top:-135px;
+}
+.countdown-section:after{
+  right:-155px;
+  bottom:-145px;
+}
+.countdown-section .section-inner{
+  position:relative;
+  z-index:2;
+}
+.countdown-section .section-kicker{
+  letter-spacing:.30em;
+}
+.countdown-section .section-title{
+  text-shadow:0 2px 18px rgba(0,0,0,.16);
+}
+.countdown-section .countdown{
+  position:relative;
+  z-index:2;
+  gap:14px;
+}
+.countdown-section .time-box{
+  min-width:82px;
+  border:1px solid rgba(231,214,173,.48);
+  border-radius:4px;
+  background:linear-gradient(145deg,rgba(255,255,255,.10),rgba(255,255,255,.035));
+  box-shadow:0 8px 24px rgba(5,20,36,.12),inset 0 0 18px rgba(255,255,255,.025);
+}
+.countdown-section .time-box strong{
+  color:#fffaf0;
+  text-shadow:0 1px 8px rgba(0,0,0,.18);
+}
+.countdown-section .time-box span{
+  color:#ead9b2;
+}
+@media(max-width:600px){
+  .countdown-section{
+    padding:72px 0 76px;
+  }
+  .countdown-section .section-inner{
+    width:calc(100% - 34px);
+  }
+  .countdown-section .countdown{
+    gap:8px;
+    margin-top:26px;
+  }
+  .countdown-section .time-box{
+    min-width:calc(25% - 7px);
+    padding:15px 6px 12px;
+  }
+  .countdown-section .time-box strong{
+    font-size:27px;
+  }
+}
