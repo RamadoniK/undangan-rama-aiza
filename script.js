@@ -1,6 +1,15 @@
 const openButton = document.getElementById("openInvitation");
 openButton?.addEventListener("click", () => {
-  document.getElementById("invitation")?.scrollIntoView({ behavior: "smooth" });
+  // Lepaskan kunci scroll hanya setelah pengunjung menekan tombol.
+  document.documentElement.classList.remove("scroll-locked");
+  document.body.classList.remove("scroll-locked");
+
+  const invitationSection = document.getElementById("invitation");
+  if (invitationSection) {
+    requestAnimationFrame(() => {
+      invitationSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
 });
 
 const weddingDate = new Date("2027-03-28T09:00:00+07:00").getTime();
