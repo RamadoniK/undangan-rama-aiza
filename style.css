@@ -113,3 +113,20 @@ body.scroll-locked {
   .cover-clouds{opacity:.9}
   .cover-florals{opacity:.9}
 }
+
+
+/* Gerakan dekorasi dan transisi saat scroll */
+.cover-art,.cover-clouds,.cover-florals,.cover-frame{will-change:transform;transition:transform .12s linear}
+.cover-clouds img{animation:cloud-drift 46s ease-in-out infinite alternate}
+.cover-florals img{transform-origin:bottom center;animation:flower-sway 7s ease-in-out infinite alternate}
+@keyframes cloud-drift{from{translate:-1.2% 0}to{translate:1.2% 0}}
+@keyframes flower-sway{from{transform:rotate(-.35deg)}to{transform:rotate(.35deg)}}
+.scroll-reveal{opacity:0;transform:translate3d(0,28px,0);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.65,.25,1)}
+.scroll-reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
+.event-card.scroll-reveal{transition-delay:.08s}
+.gift-card.scroll-reveal{transition-delay:.12s}
+@media(prefers-reduced-motion:reduce){
+ .cover-clouds img,.cover-florals img{animation:none!important}
+ .scroll-reveal{opacity:1;transform:none;transition:none}
+ .cover-art,.cover-clouds,.cover-florals,.cover-frame{will-change:auto;transition:none}
+}
