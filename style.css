@@ -1200,3 +1200,39 @@ body.scroll-locked {
     opacity:.48 !important;
   }
 }
+
+
+/* Mobile corner ornaments: ukuran dinaikkan 2x dari pass sebelumnya. */
+@media(max-width:600px){
+  .welcome:before,.welcome:after,
+  .events:before,.events:after,
+  .location-section:before,.location-section:after,
+  .gift-section:before,.gift-section:after{
+    width:clamp(370px,108vw,490px) !important;
+    aspect-ratio:1 / 1 !important;
+    opacity:.42 !important;
+  }
+
+  .event-card:before{
+    width:264px !important;
+    height:264px !important;
+    opacity:.30 !important;
+  }
+
+  .gift-card:before,.gift-card:after{
+    width:192px !important;
+    height:192px !important;
+    opacity:.36 !important;
+  }
+
+  .countdown-section:before,.countdown-section:after{
+    width:clamp(340px,96vw,440px) !important;
+    height:clamp(340px,96vw,440px) !important;
+    opacity:.34 !important;
+  }
+
+  .footer:after{
+    height:220px !important;
+    opacity:.48 !important;
+  }
+}
