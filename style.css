@@ -73,3 +73,21 @@ button,a{font:inherit}
 @media(min-width:760px){.cover{min-height:850px}.cover-content{min-height:720px}.cover-art img{object-position:center 57%}.cover-intro{font-size:13px}.section-inner{width:min(100% - 64px,760px)}}
 @media(max-width:380px){.cover-content{padding:30px 18px}.script-name{font-size:54px}.cover-intro{font-size:11px}.countdown{gap:7px}.time-box{min-width:66px;padding:14px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+
+/* Sampul mengunci halaman sampai tombol Buka Undangan ditekan */
+html.scroll-locked,
+body.scroll-locked {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+html.scroll-locked {
+  height: 100%;
+}
+body.scroll-locked {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
