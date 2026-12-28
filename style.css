@@ -1311,3 +1311,27 @@ body.scroll-locked {
     transform:none !important;
   }
 }
+
+
+/* Fine-tune khusus ponsel: aksen lingkaran emas countdown proporsional
+   terhadap lebar layar dan tetap hanya tampak sebagian di sudut. */
+@media(max-width:600px){
+  .countdown-section:before,
+  .countdown-section:after{
+    width:clamp(210px,62vw,250px) !important;
+    height:clamp(210px,62vw,250px) !important;
+    border:1px solid rgba(231,214,173,.24) !important;
+    border-radius:50% !important;
+    background:none !important;
+    opacity:1 !important;
+  }
+  .countdown-section:before{
+    left:calc(clamp(210px,62vw,250px) * -0.64) !important;
+    top:calc(clamp(210px,62vw,250px) * -0.58) !important;
+  }
+  .countdown-section:after{
+    right:calc(clamp(210px,62vw,250px) * -0.64) !important;
+    bottom:calc(clamp(210px,62vw,250px) * -0.64) !important;
+    transform:none !important;
+  }
+}
