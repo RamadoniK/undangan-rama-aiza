@@ -1335,3 +1335,52 @@ body.scroll-locked {
     transform:none !important;
   }
 }
+
+
+/* Penyesuaian mobile: kecilkan kembali ornamen bunga pojok menjadi
+   setengah dari ukuran besar sebelumnya, tanpa mengubah desktop. */
+@media(max-width:600px){
+  .welcome:before,.welcome:after,
+  .events:before,.events:after,
+  .location-section:before,.location-section:after,
+  .gift-section:before,.gift-section:after{
+    width:clamp(185px,54vw,245px) !important;
+    aspect-ratio:1 / 1 !important;
+    opacity:.42 !important;
+  }
+
+  .event-card:before{
+    width:132px !important;
+    height:132px !important;
+    opacity:.30 !important;
+  }
+
+  .gift-card:before,.gift-card:after{
+    width:96px !important;
+    height:96px !important;
+    opacity:.36 !important;
+  }
+
+  /* Tombol petunjuk arah dibuat lebih kontras dan mudah disentuh di HP. */
+  #directionsLink.button-outline{
+    display:inline-flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+    min-height:48px !important;
+    margin-top:20px !important;
+    padding:14px 28px !important;
+    border:1px solid #b89552 !important;
+    border-radius:999px !important;
+    background:linear-gradient(135deg,#17365c,#284f75) !important;
+    color:#fff !important;
+    font-size:12px !important;
+    font-weight:600 !important;
+    letter-spacing:.10em !important;
+    box-shadow:0 8px 20px rgba(23,54,92,.22) !important;
+    text-shadow:0 1px 2px rgba(0,0,0,.12) !important;
+  }
+  #directionsLink.button-outline:active{
+    transform:translateY(1px) !important;
+    box-shadow:0 4px 12px rgba(23,54,92,.18) !important;
+  }
+}
