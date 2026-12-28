@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" role="img" aria-labelledby="title desc">
+<title id="title">Ilustrasi lanskap Minangkabau untuk undangan Rama dan Aiza</title>
+<desc id="desc">Rumah Gadang bergaya ilustrasi vektor dengan perspektif tiga perempat, berdiri di atas tanah di depan pegunungan dan pepohonan.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c5dce1"/><stop offset=".58" stop-color="#e8e9df"/><stop offset="1" stop-color="#d4ded9"/></linearGradient>
+ <linearGradient id="mount" x2="0" y2="1"><stop stop-color="#7e9caf"/><stop offset="1" stop-color="#486b88"/></linearGradient>
+ <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#728d82"/><stop offset="1" stop-color="#344f4b"/></linearGradient>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f2e5c8"/><stop offset="1" stop-color="#c99d69"/></linearGradient>
+ <linearGradient id="roof" x2="0" y2="1"><stop stop-color="#355a7b"/><stop offset="1" stop-color="#152f50"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1200" height="1800" fill="url(#sky)"/>
+<g opacity=".48" fill="#fffdf2"><path d="M0 250Q190 165 380 245T760 225T1200 230V360H0Z"/><path d="M0 440Q210 350 430 430T850 405T1200 420V520H0Z" opacity=".55"/></g>
+<g fill="url(#mount)" opacity=".92"><path d="M0 800 120 650 220 720 380 500 510 700 650 470 790 680 960 500 1080 690 1200 570V1120H0Z"/><path d="m0 900 190-140 150 100 190-170 170 180 170-140 160 140 170-120v420H0Z" fill="#8ba8b0" opacity=".65"/></g>
+<g fill="#f7f5e9" opacity=".65"><path d="m345 544 35-44 32 44-33-18Z"/><path d="m617 513 34-43 31 47-34-20Z"/><path d="m940 541 25-38 31 43-30-18Z"/></g>
+<ellipse cx="610" cy="1260" rx="690" ry="260" fill="#c4d2c9" opacity=".5" filter="url(#soft)"/>
+<path d="M0 1070Q250 980 470 1070T900 1040T1200 1030V1800H0Z" fill="url(#ground)"/>
+<path d="M0 1220Q250 1130 480 1210T900 1170T1200 1180V1800H0Z" fill="#536f64" opacity=".7"/>
+<!-- distant trees rooted on the hillside -->
+<g fill="#365a57" opacity=".8"><path d="M20 1120q-70-100-10-210 20 80 65 0 45 120-15 210Z"/><path d="M1120 1090q-75-120-8-245 25 85 72-5 45 145-18 250Z"/><path d="M1030 1120q-45-80-5-160 20 70 48-3 35 100-10 165Z"/></g>
+<!-- House shadow and stilts, grounded on the slope -->
+<ellipse cx="620" cy="1480" rx="510" ry="105" fill="#203c3c" opacity=".32"/>
+<g stroke="#233e55" stroke-width="12" fill="#b98d62">
+ <path d="M250 1220v255M355 1190v285M480 1165v310M610 1140v335M760 1115v360M900 1080v395"/>
+ <path d="M300 1440 1000 1320M270 1490 970 1370" stroke="#d9c39b" stroke-width="18"/>
+</g>
+<!-- side volume -->
+<path d="M760 900 1035 790 1080 1170 780 1260Z" fill="#a87556" stroke="#183653" stroke-width="15"/>
+<path d="M790 930 1030 835 1045 905 790 1005Z" fill="#d9b27d"/>
+<path d="M810 1035 1045 950 1055 1145 810 1220Z" fill="#e6c99a"/>
+<!-- front facade, angled three-quarter perspective -->
+<path d="M210 970 780 835 790 1260 210 1390Z" fill="url(#wall)" stroke="#183653" stroke-width="17" stroke-linejoin="round"/>
+<path d="M210 970 780 835 780 900 210 1035Z" fill="#b9855f"/>
+<path d="M210 970 780 835 1035 790 760 900Z" fill="#294c6c" stroke="#173452" stroke-width="17" stroke-linejoin="round"/>
+<!-- roof planes and dramatic gonjong, all attached to roof ridge -->
+<path d="M165 970 295 760 335 950 430 630 470 900 590 520 625 870 750 390 765 835 910 310 880 865 1045 260 1005 900 780 970Z" fill="url(#roof)" stroke="#173452" stroke-width="17" stroke-linejoin="round"/>
+<path d="M165 970 295 760 335 950 430 630 470 900 590 520 625 870 750 390 765 835 910 310 880 865 1045 260" fill="none" stroke="#d4b477" stroke-width="13" stroke-linejoin="round"/>
+<path d="M230 990 780 865 1005 820" fill="none" stroke="#d8bd85" stroke-width="13"/>
+<!-- roof eaves -->
+<path d="M180 1000 780 875 1060 815" fill="none" stroke="#142f50" stroke-width="32" stroke-linecap="round"/>
+<path d="M190 1012 780 890 1050 830" fill="none" stroke="#c8a46b" stroke-width="7"/>
+<!-- facade windows and doors -->
+<g fill="#274865" stroke="#f4e4c5" stroke-width="10">
+ <path d="M285 1080 355 1065 355 1225 285 1240Z"/>
+ <path d="M405 1052 480 1035 480 1200 405 1217Z"/>
+ <path d="M530 1023 605 1005 605 1170 530 1188Z"/>
+ <path d="M655 994 725 978 725 1142 655 1158Z"/>
+</g>
+<g stroke="#e6cf9e" stroke-width="8" fill="none"><path d="M320 1070v160M440 1045v165M565 1015v165M690 987v165"/><path d="M285 1155 355 1140M405 1128 480 1110M530 1097 605 1080M655 1068 725 1052"/></g>
+<path d="M485 1198 560 1180 560 1365 485 1382Z" fill="#173653" stroke="#f0d9ad" stroke-width="10"/>
+<path d="M510 1210v155M535 1204v155" stroke="#c69f68" stroke-width="6"/>
+<!-- carved fascia -->
+<path d="M215 1030 780 900 1035 850" fill="none" stroke="#e5c995" stroke-width="18"/>
+<path d="M220 1048 780 918 1038 868" fill="none" stroke="#294b68" stroke-width="7" stroke-dasharray="16 12"/>
+<!-- front steps touch ground -->
+<path d="M470 1385 595 1357 650 1425 520 1452Z" fill="#d9c29a" stroke="#24435c" stroke-width="10"/>
+<path d="M490 1420 620 1392 675 1460 540 1490Z" fill="#b99a70" stroke="#24435c" stroke-width="10"/>
+<!-- ground plants in foreground -->
+<g fill="#d8c89d"><path d="M50 1510q40-110 80-10 40-90 65 20-75 40-145-10Z"/><path d="M970 1500q45-120 85-10 35-95 65 15-80 45-150-5Z"/></g>
+<g stroke="#e5d5ae" stroke-width="9" fill="none"><path d="M90 1550q-15-90 15-145m15 145q30-95 65-115m835 95q-10-100 30-145m10 145q35-90 70-110"/></g>
+<g fill="#f7f0dc"><circle cx="105" cy="1400" r="17"/><circle cx="145" cy="1440" r="13"/><circle cx="1030" cy="1395" r="18"/><circle cx="1090" cy="1440" r="13"/></g>
+<g fill="#d0b078" opacity=".9"><circle cx="105" cy="1400" r="6"/><circle cx="145" cy="1440" r="5"/><circle cx="1030" cy="1395" r="6"/><circle cx="1090" cy="1440" r="5"/></g>
+</svg>
