@@ -1384,3 +1384,43 @@ body.scroll-locked {
     box-shadow:0 4px 12px rgba(23,54,92,.18) !important;
   }
 }
+
+
+/* Identitas keluarga kedua mempelai: tipografi ringan, tanpa mengubah dekorasi. */
+.family-names{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+  max-width:620px;
+  margin:24px auto 8px;
+  text-align:center;
+}
+.family-person{
+  padding:14px 12px;
+  border-top:1px solid rgba(190,157,91,.48);
+  border-bottom:1px solid rgba(190,157,91,.30);
+}
+.family-label{
+  margin:0 0 8px;
+  color:#9a783e;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+.family-parent{
+  margin:0;
+  color:#4e4b43;
+  font-family:"Playfair Display",serif;
+  font-size:clamp(14px,1.7vw,16px);
+  line-height:1.8;
+}
+@media(max-width:600px){
+  .family-names{
+    grid-template-columns:1fr;
+    gap:12px;
+    margin:20px auto 6px;
+  }
+  .family-person{padding:12px 10px}
+  .family-parent{font-size:14px;line-height:1.75}
+}
