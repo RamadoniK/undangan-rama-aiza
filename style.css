@@ -763,3 +763,50 @@ body.scroll-locked {
     width:min(70vw, 310px);
   }
 }
+
+
+/* Penegasan ornamen khusus layar ponsel: diperbesar dan ditarik ke tepi */
+@media(max-width:600px){
+  .cover-florals{
+    position:absolute !important;
+    inset:0 !important;
+    width:100% !important;
+    height:100% !important;
+    overflow:hidden !important;
+    z-index:6 !important;
+    pointer-events:none !important;
+  }
+  .cover-florals img{
+    position:absolute !important;
+    top:-2vw !important;
+    left:-2vw !important;
+    right:auto !important;
+    bottom:auto !important;
+    display:block !important;
+    width:88vw !important;
+    height:auto !important;
+    max-width:none !important;
+    max-height:none !important;
+    object-fit:contain !important;
+    object-position:top left !important;
+    transform:none !important;
+    opacity:1 !important;
+  }
+  .cover-florals:after{
+    position:absolute !important;
+    right:-2vw !important;
+    bottom:-2vw !important;
+    width:88vw !important;
+    height:88vw !important;
+    opacity:1 !important;
+    transform:rotate(180deg) !important;
+    z-index:0 !important;
+  }
+  .cover-content > *{
+    z-index:8 !important;
+  }
+}
+@media(max-width:380px){
+  .cover-florals img{width:92vw !important}
+  .cover-florals:after{width:92vw !important;height:92vw !important}
+}
