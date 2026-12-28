@@ -618,3 +618,22 @@ body.scroll-locked {
   .cover-content:before{background:rgba(255,253,246,.07) !important}
   .cover-frame img{transform:scale(1.12) !important}
 }
+
+
+/* Tahap 1: hilangkan bidang warna di belakang tulisan pada semua layar */
+.cover-content{
+  background:transparent !important;
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+  box-shadow:none !important;
+}
+.cover-content:before{
+  background:transparent !important;
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+}
+.cover-content:after{
+  background:transparent !important;
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+}
