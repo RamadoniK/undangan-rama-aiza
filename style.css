@@ -257,3 +257,55 @@ body.scroll-locked {
  .cover-florals img{object-fit:cover}
  .cover-frame{inset:2px}
 }
+
+
+/* --- Perbaikan tinggi sampul dan akses tombol pada layar pendek --- */
+.cover{
+  min-height:100svh;
+  min-height:100dvh;
+  height:100svh;
+  height:100dvh;
+  padding:14px 10px 38px;
+  overflow:hidden;
+  place-items:center;
+}
+.cover-content{
+  width:min(100%,620px);
+  min-height:0 !important;
+  max-height:calc(100svh - 76px);
+  max-height:calc(100dvh - 76px);
+  padding:clamp(18px,3.5vh,38px) clamp(18px,5vw,42px) 24px;
+  display:flex;
+  justify-content:center;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  touch-action:pan-y;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  pointer-events:auto;
+}
+.cover-content::-webkit-scrollbar{display:none}
+.cover-content > *{flex-shrink:0}
+.cover-content .ornament-line{margin:12px 0 8px}
+.cover-content .ornament-line.lower{margin:10px 0 8px}
+.cover-content .script-name{font-size:clamp(48px,10vw,82px)}
+.cover-content .ampersand{font-size:22px;margin:2px 0}
+.cover-content .cover-intro{margin-top:12px;line-height:1.55;font-size:clamp(11px,2.5vw,14px)}
+.cover-content .guest-note{margin-top:12px;font-size:12px}
+.cover-content .button-primary{margin-top:14px;padding:12px 25px;min-height:44px;position:relative;z-index:10}
+.cover-frame,.cover-florals,.cover-house,.cover-plants,.cover-art,.cover-wash{pointer-events:none}
+@media(min-width:760px){
+  .cover{min-height:100dvh;height:100dvh;padding:18px 18px 42px}
+  .cover-content{max-height:calc(100dvh - 84px);padding:26px 42px 26px}
+  .cover-content .script-name{font-size:clamp(62px,7vw,88px)}
+}
+@media(max-height:720px){
+  .cover{padding-top:8px;padding-bottom:30px}
+  .cover-content{max-height:calc(100dvh - 54px);padding:14px 18px 18px}
+  .cover-content .ornament-line{margin:7px 0 4px}
+  .cover-content .ornament-line.lower{margin:6px 0 4px}
+  .cover-content .script-name{font-size:clamp(44px,8vh,64px)}
+  .cover-content .cover-intro{margin-top:8px;line-height:1.4}
+  .cover-content .guest-note{margin-top:8px}
+  .cover-content .button-primary{margin-top:10px}
+}
