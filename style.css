@@ -404,3 +404,47 @@ body.scroll-locked {
   .cover-content .guest-note{margin-top:5px}
   .cover-content .button-primary{margin-top:7px;min-height:42px}
 }
+
+
+/* Penyempurnaan sampul smartphone: tombol punya ruang dari bingkai emas,
+   sementara ilustrasi bunga mengisi seluruh kanvas layar. */
+@media (max-width:600px){
+  .cover{
+    min-height:100svh;
+    min-height:100dvh;
+    height:100svh;
+    height:100dvh;
+    padding:12px 10px 24px;
+  }
+  .cover-content{
+    width: min(100%, 440px);
+    max-height:calc(100svh - 52px);
+    max-height:calc(100dvh - 52px);
+    padding:clamp(24px,5vh,42px) 22px clamp(42px,8vh,62px);
+    overflow-y:auto;
+  }
+  .cover-content .button-primary{
+    margin-top:12px;
+    margin-bottom:8px;
+    padding:11px 21px;
+    min-height:44px;
+    font-size:10px;
+    letter-spacing:.1em;
+    z-index:10;
+  }
+  .cover-content:before{inset:7px 5px 9px}
+  .cover-content:after{inset:13px 11px 15px}
+  .cover-frame{inset:0 !important}
+  .cover-florals{
+    inset:0 !important;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+  }
+  .cover-florals img{
+    width:100%;
+    height:100%;
+    object-fit:fill !important;
+    object-position:center center;
+  }
+}
