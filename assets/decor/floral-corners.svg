@@ -1,32 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800">
-<g fill="none" stroke="#b89551" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M0 35 Q95 90 125 185 Q155 265 235 305 M0 160 Q85 195 145 280 Q190 345 270 360"/>
-  <path d="M1200 35 Q1105 90 1075 185 Q1045 265 965 305 M1200 160 Q1115 195 1055 280 Q1010 345 930 360"/>
-  <path d="M0 1750 Q95 1695 125 1605 Q155 1525 235 1485 M0 1625 Q85 1590 145 1505 Q190 1440 270 1425"/>
-  <path d="M1200 1750 Q1105 1695 1075 1605 Q1045 1525 965 1485 M1200 1625 Q1115 1590 1055 1505 Q1010 1440 930 1425"/>
+<g fill="none" stroke="#b89559" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-20 80Q120 90 185 205Q225 275 310 300M-10 180Q115 185 160 300Q190 365 275 390"/>
+ <path d="M1220 80Q1080 90 1015 205Q975 275 890 300M1210 180Q1085 185 1040 300Q1010 365 925 390"/>
+ <path d="M-20 1720Q120 1710 185 1595Q225 1525 310 1500M-10 1620Q115 1615 160 1500Q190 1435 275 1410"/>
+ <path d="M1220 1720Q1080 1710 1015 1595Q975 1525 890 1500M1210 1620Q1085 1615 1040 1500Q1010 1435 925 1410"/>
 </g>
-<g fill="#e9dfc5" stroke="#b89551" stroke-width="4">
-  <g transform="translate(165 235) scale(.82)">
-    <ellipse cy="-42" rx="23" ry="49"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(60)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(120)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(180)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(240)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(300)"/><circle r="20" fill="#c5a15a"/>
-  </g>
-  <g transform="translate(1035 235) scale(.82)">
-    <ellipse cy="-42" rx="23" ry="49"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(60)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(120)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(180)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(240)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(300)"/><circle r="20" fill="#c5a15a"/>
-  </g>
-  <g transform="translate(165 1555) scale(.9)">
-    <ellipse cy="-42" rx="23" ry="49"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(60)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(120)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(180)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(240)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(300)"/><circle r="20" fill="#c5a15a"/>
-  </g>
-  <g transform="translate(1035 1555) scale(.9)">
-    <ellipse cy="-42" rx="23" ry="49"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(60)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(120)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(180)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(240)"/><ellipse cy="-42" rx="23" ry="49" transform="rotate(300)"/><circle r="20" fill="#c5a15a"/>
-  </g>
+<!-- curling tendrils -->
+<g fill="none" stroke="#c5a15a" stroke-width="3.5" opacity=".95">
+ <path d="M65 110q80-65 105 10q15 45-25 60q-35 12-45-18M1135 110q-80-65-105 10q-15 45 25 60q35 12 45-18"/>
+ <path d="M70 1690q80 65 105-10q15-45-25-60q-35-12-45 18M1130 1690q-80 65-105-10q-15-45 25-60q35-12 45 18"/>
 </g>
-<g fill="#8b9b78" stroke="#718363" stroke-width="3">
-  <path d="M30 310 Q105 245 125 165 Q165 220 112 300 Q165 275 205 285 Q155 340 70 350Z"/>
-  <path d="M1170 310 Q1095 245 1075 165 Q1035 220 1088 300 Q1035 275 995 285 Q1045 340 1130 350Z"/>
-  <path d="M30 1490 Q105 1555 125 1635 Q165 1580 112 1500 Q165 1525 205 1515 Q155 1460 70 1450Z"/>
-  <path d="M1170 1490 Q1095 1555 1075 1635 Q1035 1580 1088 1500 Q1035 1525 995 1515 Q1045 1460 1130 1450Z"/>
+<!-- layered blossoms -->
+<g fill="#fff8e8" stroke="#b89559" stroke-width="4">
+ <g transform="translate(205 270)">
+  <ellipse cy="-47" rx="25" ry="58"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(45)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(90)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(135)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(180)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(225)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(270)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(315)"/><circle r="23" fill="#c5a15a"/>
+ </g>
+ <g transform="translate(995 270)">
+  <ellipse cy="-47" rx="25" ry="58"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(45)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(90)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(135)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(180)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(225)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(270)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(315)"/><circle r="23" fill="#c5a15a"/>
+ </g>
+ <g transform="translate(205 1530) scale(.86)">
+  <ellipse cy="-47" rx="25" ry="58"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(45)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(90)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(135)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(180)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(225)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(270)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(315)"/><circle r="23" fill="#c5a15a"/>
+ </g>
+ <g transform="translate(995 1530) scale(.86)">
+  <ellipse cy="-47" rx="25" ry="58"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(45)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(90)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(135)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(180)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(225)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(270)"/><ellipse cy="-47" rx="25" ry="58" transform="rotate(315)"/><circle r="23" fill="#c5a15a"/>
+ </g>
 </g>
-<g fill="none" stroke="#8b9b78" stroke-width="4" stroke-linecap="round">
-  <path d="M85 330q-35-75-10-120m45 105q45-65 30-115m965 130q35-75 10-120m-45 105q-45-65-30-115"/>
-  <path d="M85 1470q-35 75-10 120m45-105q45 65 30 115m965-130q35 75 10 120m-45-105q-45 65-30 115"/>
+<!-- elongated leaves and foliage -->
+<g fill="#8fa184" stroke="#6f846c" stroke-width="4">
+ <path d="M25 330Q70 220 165 205Q150 300 55 365Q150 320 235 355Q155 415 70 385Z"/>
+ <path d="M1175 330Q1130 220 1035 205Q1050 300 1145 365Q1050 320 965 355Q1045 415 1130 385Z"/>
+ <path d="M25 1470Q70 1580 165 1595Q150 1500 55 1435Q150 1480 235 1445Q155 1385 70 1415Z"/>
+ <path d="M1175 1470Q1130 1580 1035 1595Q1050 1500 1145 1435Q1050 1480 965 1445Q1045 1385 1130 1415Z"/>
 </g>
+<g fill="none" stroke="#c5a15a" stroke-width="3"><path d="M65 345q40-65 95-115M1135 345q-40-65-95-115M65 1455q40 65 95 115M1135 1455q-40 65-95 115"/></g>
 </svg>
