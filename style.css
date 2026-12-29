@@ -1448,3 +1448,35 @@ body.scroll-locked {
   .couple-name{white-space:nowrap}
   .couple-separator{font-size:.85em;line-height:1.1}
 }
+
+
+/* Penataan identitas pasangan: nama lebih menonjol, diikuti asal keluarga. */
+.couple-profiles{display:flex;align-items:stretch;justify-content:center;gap:clamp(18px,4vw,38px);max-width:720px;margin:26px auto 8px}
+.couple-profile{flex:1 1 0;min-width:0;padding:12px 8px 15px;border-top:1px solid rgba(190,157,91,.48);border-bottom:1px solid rgba(190,157,91,.30);text-align:center}
+.profile-name{color:#a98443;font-family:"Parisienne","Playfair Display",serif;font-size:clamp(27px,3.4vw,38px);line-height:1.2;white-space:normal}
+.profile-label{margin-top:9px;color:#9a783e;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.profile-parents{margin-top:4px;color:#4e4b43;font-family:"Playfair Display",serif;font-size:clamp(14px,1.7vw,16px);line-height:1.6}
+.profile-ampersand{align-self:center;color:var(--blue);font-family:"Playfair Display",serif;font-size:25px;font-style:italic}
+@media(max-width:600px){
+ .couple-profiles{flex-direction:column;align-items:center;gap:9px;margin:22px auto 6px;max-width:440px}
+ .couple-profile{width:100%;padding:10px 8px 12px}
+ .profile-name{font-size:clamp(30px,8vw,39px);line-height:1.18}
+ .profile-label{margin-top:6px;font-size:10px}
+ .profile-parents{font-size:14px}
+ .profile-ampersand{font-size:20px;line-height:1}
+}
+/* Kartu acara lebih ringkas: kurangi ruang kosong tanpa mengubah ornamen. */
+.event-card{padding:27px 20px 24px!important;margin-top:16px!important}
+.event-card h3{margin:5px 0!important;font-size:28px!important}
+.event-card .gold-divider{margin:10px auto!important}
+.event-card .event-place{margin-top:6px!important}
+@media(max-width:600px){.event-card{padding:25px 17px 22px!important;margin-top:14px!important}.event-card h3{font-size:26px!important}}
+/* Posisi bunga diseragamkan lintas Safari iOS dan browser Android. */
+@media(max-width:600px){
+ .cover-florals img{top:clamp(10px,2.5svh,22px)!important;left:0!important;width:88vw!important;object-position:top left!important}
+ .cover-florals:after{right:0!important;bottom:0!important;width:88vw!important;height:88vw!important}
+}
+@supports (-webkit-touch-callout:none){
+ @media(max-width:600px){.cover-florals img{top:clamp(12px,2.8svh,24px)!important}}
+}
+.footer-welcome{margin-top:8px;color:#e5cd94;font-family:"Playfair Display",serif;font-size:13px;font-style:italic;letter-spacing:.02em}
