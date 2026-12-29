@@ -109,3 +109,89 @@ function updateCountdown() {
 }
 updateCountdown();
 window.setInterval(updateCountdown, 1000);
+
+
+// Buku ucapan bersama Supabase. Isi URL dan anon key setelah proyek dibuat.
+(() => {
+  const SUPABASE_URL = "PASTE_SUPABASE_PROJECT_URL_HERE";
+  const SUPABASE_ANON_KEY = "PASTE_SUPABASE_ANON_KEY_HERE";
+  const messagesBox = document.getElementById("guestMessages");
+  const statusNode = document.getElementById("guestChatStatus");
+  const form = document.getElementById("guestMessageForm");
+  if (!messagesBox || !form) return;
+
+  const feedback = document.getElementById("guestChatFeedback");
+  const sendButton = document.getElementById("guestSendButton");
+  const nameInput = document.getElementById("guestName");
+  const messageInput = document.getElementById("guestMessage");
+  const configReady = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("PASTE_") && !SUPABASE_ANON_KEY.includes("PASTE_");
+
+  function showStatus(message) {
+    if (statusNode) { statusNode.textContent = message; statusNode.hidden = false; }
+  }
+  function addMessage(item) {
+    if (statusNode) statusNode.hidden = true;
+    const bubble = document.createElement("article");
+    bubble.className = "guest-message";
+    const author = document.createElement("p");
+    author.className = "guest-message-name";
+    author.textContent = item.name;
+    const body = document.createElement("p");
+    body.className = "guest-message-text";
+    body.textContent = item.message;
+    const time = document.createElement("p");
+    time.className = "guest-message-time";
+    const date = new Date(item.created_at);
+    time.textContent = Number.isNaN(date.getTime()) ? "" : date.toLocaleString("id-ID", {dateStyle:"medium",timeStyle:"short"});
+    bubble.append(author, body, time);
+    messagesBox.appendChild(bubble);
+  }
+  if (!configReady) {
+    showStatus("Buku ucapan sedang disiapkan. Silakan kembali sebentar lagi.");
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      if (feedback) feedback.textContent = "Koneksi buku ucapan belum diaktifkan.";
+    });
+    return;
+  }
+
+  const library = document.createElement("script");
+  library.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
+  library.onload = async () => {
+    const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+    async function loadMessages() {
+      const {data,error} = await client.from("guest_wishes").select("id,name,message,created_at").order("created_at",{ascending:true}).limit(100);
+      if (error) { showStatus("Ucapan belum dapat dimuat. Coba muat ulang halaman."); return; }
+      messagesBox.querySelectorAll(".guest-message").forEach(node => node.remove());
+      if (!data || data.length === 0) { showStatus("Belum ada ucapan. Jadilah yang pertama mengirim doa!"); return; }
+      data.forEach(addMessage);
+      messagesBox.scrollTop = messagesBox.scrollHeight;
+    }
+    await loadMessages();
+    client.channel("shared-guest-wishes")
+      .on("postgres_changes",{event:"INSERT",schema:"public",table:"guest_wishes"},payload => {
+        if (statusNode) statusNode.hidden = true;
+        addMessage(payload.new);
+        messagesBox.scrollTop = messagesBox.scrollHeight;
+      }).subscribe();
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      const name = nameInput.value.trim().replace(/\\s+/g," ");
+      const message = messageInput.value.trim();
+      if (!name || !message || name.length > 50 || message.length > 500) return;
+      sendButton.disabled = true;
+      if (feedback) feedback.textContent = "Mengirim ucapan...";
+      const {error} = await client.from("guest_wishes").insert({name,message});
+      sendButton.disabled = false;
+      if (error) {
+        if (feedback) feedback.textContent = "Ucapan belum terkirim. Silakan coba lagi.";
+        return;
+      }
+      form.reset();
+      if (feedback) feedback.textContent = "Terima kasih, ucapan Anda berhasil dikirim.";
+    });
+  };
+  library.onerror = () => showStatus("Koneksi buku ucapan gagal dimuat. Coba muat ulang halaman.");
+  document.head.appendChild(library);
+})();
