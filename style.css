@@ -1488,3 +1488,53 @@ body.scroll-locked {
 .couple-profiles.parit-order #profileRama{order:1}
 .couple-profiles.parit-order .profile-ampersand{order:2}
 .couple-profiles.parit-order #profileAiza{order:3}
+
+
+/* Buku ucapan bersama untuk kedua versi undangan */
+.guestbook-section{
+  position:relative;isolation:isolate;overflow:hidden;
+  padding:82px 18px 88px;
+  background:linear-gradient(145deg,#f8f6ef 0%,#fffefa 52%,#edf1ef 100%);
+}
+.guestbook-section:before,.guestbook-section:after{
+  content:"";position:absolute;z-index:-1;width:clamp(150px,24vw,250px);aspect-ratio:1;
+  background:url("assets/aset_grafis_v2/tanaman_pojok_kuning.png") center/contain no-repeat;
+  opacity:.17;pointer-events:none;
+}
+.guestbook-section:before{left:-60px;top:-55px}
+.guestbook-section:after{right:-60px;bottom:-55px;transform:rotate(180deg)}
+.guestbook-inner{width:min(100%,620px);margin:0 auto;text-align:center}
+.guestbook-intro{margin:-8px auto 25px;color:#657487;font-size:13px;line-height:1.8}
+.guest-chat{
+  overflow:hidden;border:1px solid rgba(197,161,90,.72);border-radius:8px;
+  background:rgba(255,254,250,.94);box-shadow:0 16px 38px rgba(23,54,92,.10);text-align:left;
+}
+.guest-chat-messages{
+  height:310px;overflow-y:auto;overscroll-behavior:contain;padding:18px 15px;
+  display:flex;flex-direction:column;gap:12px;background:
+  radial-gradient(ellipse at top right,rgba(231,214,173,.16),transparent 55%),#f8f6ef;
+  scroll-behavior:smooth;
+}
+.guest-chat-status{margin:auto;color:#7c8791;text-align:center;font-size:12px;line-height:1.7}
+.guest-message{align-self:flex-start;max-width:88%;padding:11px 14px;border:1px solid #e6dcc4;border-radius:4px 14px 14px 14px;background:#fffefa;box-shadow:0 3px 10px rgba(23,54,92,.04)}
+.guest-message:nth-child(even){align-self:flex-end;border-color:#d8e1e7;border-radius:14px 4px 14px 14px;background:#edf2f4}
+.guest-message-name{margin-bottom:4px;color:#9a783e;font-size:11px;font-weight:700;letter-spacing:.04em}
+.guest-message-text{color:#405166;font-size:13px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.guest-message-time{margin-top:5px;color:#8a929b;font-size:9px;text-align:right}
+.guest-chat-form{display:grid;gap:8px;padding:18px;border-top:1px solid #e7dcc2}
+.guest-chat-label{color:#53657a;font-size:11px;font-weight:600;letter-spacing:.04em}
+.guest-chat-form input,.guest-chat-form textarea{
+  width:100%;border:1px solid #d9d1bf;border-radius:4px;padding:11px 12px;
+  background:#fffefa;color:#34465a;font:13px "DM Sans",sans-serif;outline:none;
+}
+.guest-chat-form input:focus,.guest-chat-form textarea:focus{border-color:#b89552;box-shadow:0 0 0 3px rgba(197,161,90,.13)}
+.guest-chat-form textarea{resize:vertical;min-height:76px}
+.guest-send-button{justify-self:center;margin-top:5px}
+.guest-chat-footnote{color:#8a929b;text-align:center;font-size:10px;line-height:1.6}
+@media(max-width:600px){
+ .guestbook-section{padding:70px 15px 76px}
+ .guestbook-section:before,.guestbook-section:after{width:180px;opacity:.14}
+ .guest-chat-messages{height:290px;padding:14px 11px}
+ .guest-chat-form{padding:15px}
+ .guest-message{max-width:94%}
+}
