@@ -1538,3 +1538,53 @@ body.scroll-locked {
  .guest-chat-form{padding:15px}
  .guest-message{max-width:94%}
 }
+
+
+/* Buku tamu netral: daftar ucapan satu kolom, bukan percakapan dua arah. */
+.guest-chat-messages{
+  align-items:stretch;
+  gap:10px;
+  padding:18px;
+}
+.guest-message,
+.guest-message:nth-child(even){
+  display:block;
+  align-self:stretch;
+  width:100%;
+  max-width:100%;
+  padding:13px 15px;
+  border:1px solid rgba(197,161,90,.34);
+  border-left:3px solid #c5a15a;
+  border-radius:5px;
+  background:rgba(255,254,250,.96);
+  box-shadow:0 3px 10px rgba(23,54,92,.035);
+}
+.guest-message:nth-child(even){
+  border-color:rgba(197,161,90,.34);
+  border-left-color:#c5a15a;
+  background:rgba(255,254,250,.96);
+}
+.guest-message-name{
+  margin-bottom:5px;
+  color:#17365c;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.02em;
+  text-align:left;
+}
+.guest-message-text{
+  color:#405166;
+  font-size:13px;
+  line-height:1.7;
+  text-align:left;
+}
+.guest-message-time{
+  margin-top:7px;
+  color:#9299a1;
+  font-size:10px;
+  text-align:left;
+}
+@media(max-width:600px){
+  .guest-chat-messages{padding:13px 11px;gap:9px}
+  .guest-message,.guest-message:nth-child(even){padding:12px 13px}
+}
