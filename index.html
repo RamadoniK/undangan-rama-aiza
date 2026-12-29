@@ -142,6 +142,27 @@
       <p class="footer-welcome">Kami tunggu kedatangan Anda.</p>
     </footer>
   </main>
-  <script src="script.js"></script>
+
+    <section class="guestbook-section" id="guestbook">
+      <div class="guestbook-inner">
+        <p class="section-kicker">Guest Wishes</p>
+        <h2 class="section-title">Ucapan &amp; Doa</h2>
+        <p class="guestbook-intro">Bagikan doa dan ucapan terbaik untuk Rama &amp; Aiza.</p>
+        <div class="guest-chat" aria-live="polite">
+          <div class="guest-chat-messages" id="guestMessages">
+            <p class="guest-chat-status" id="guestChatStatus">Buku ucapan akan segera tersedia.</p>
+          </div>
+          <form class="guest-chat-form" id="guestMessageForm">
+            <label class="guest-chat-label" for="guestName">Nama</label>
+            <input id="guestName" name="name" maxlength="50" autocomplete="name" placeholder="Nama Anda" required>
+            <label class="guest-chat-label" for="guestMessage">Ucapan dan doa</label>
+            <textarea id="guestMessage" name="message" maxlength="500" rows="3" placeholder="Tuliskan ucapan terbaik..." required></textarea>
+            <button class="button button-primary guest-send-button" id="guestSendButton" type="submit">Kirim Ucapan <span>↗</span></button>
+            <p class="guest-chat-footnote" id="guestChatFeedback">Ucapan akan terlihat oleh tamu dari kedua versi undangan.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+\n  <script src="script.js"></script>
 </body>
 </html>
