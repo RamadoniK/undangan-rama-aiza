@@ -1480,3 +1480,11 @@ body.scroll-locked {
  @media(max-width:600px){.cover-florals img{top:clamp(12px,2.8svh,24px)!important}}
 }
 .footer-welcome{margin-top:8px;color:#e5cd94;font-family:"Playfair Display",serif;font-size:13px;font-style:italic;letter-spacing:.02em}
+
+/* Urutan visual pasangan per lokasi; tanda & selalu berada di tengah. */
+.couple-profiles.abin-order #profileAiza{order:1}
+.couple-profiles.abin-order .profile-ampersand{order:2}
+.couple-profiles.abin-order #profileRama{order:3}
+.couple-profiles.parit-order #profileRama{order:1}
+.couple-profiles.parit-order .profile-ampersand{order:2}
+.couple-profiles.parit-order #profileAiza{order:3}
