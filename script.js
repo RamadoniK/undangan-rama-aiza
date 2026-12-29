@@ -8,15 +8,10 @@ document.querySelectorAll(".reception-card").forEach((card) => {
 });
 
 // Urutan pasangan mengikuti lokasi undangan: Aiza dahulu di Abin, Rama dahulu di Parit.
-const profileRama = document.getElementById("profileRama");
-const profileAiza = document.getElementById("profileAiza");
 const profileContainer = document.querySelector(".couple-profiles");
-if (profileContainer && profileRama && profileAiza) {
-  if (invitationVersion === "abin") {
-    profileContainer.insertBefore(profileAiza, profileRama);
-  } else {
-    profileContainer.insertBefore(profileRama, profileAiza);
-  }
+if (profileContainer) {
+  profileContainer.classList.toggle("abin-order", invitationVersion === "abin");
+  profileContainer.classList.toggle("parit-order", invitationVersion === "parit");
 }
 
 const eventMap = document.getElementById("eventMap");
