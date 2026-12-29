@@ -7,6 +7,18 @@ document.querySelectorAll(".reception-card").forEach((card) => {
   card.hidden = card.dataset.reception !== invitationVersion;
 });
 
+// Urutan pasangan mengikuti lokasi undangan: Aiza dahulu di Abin, Rama dahulu di Parit.
+const profileRama = document.getElementById("profileRama");
+const profileAiza = document.getElementById("profileAiza");
+const profileContainer = document.querySelector(".couple-profiles");
+if (profileContainer && profileRama && profileAiza) {
+  if (invitationVersion === "abin") {
+    profileContainer.insertBefore(profileAiza, profileRama);
+  } else {
+    profileContainer.insertBefore(profileRama, profileAiza);
+  }
+}
+
 const eventMap = document.getElementById("eventMap");
 const eventAddress = document.getElementById("eventAddress");
 const directionsLink = document.getElementById("directionsLink");
