@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Parisienne&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261228-mobile2">
+  <link rel="stylesheet" href="style.css?v=20261229-layout1">
 </head>
 <body class="scroll-locked">
   <main>
@@ -20,7 +20,6 @@
       <div class="cover-wash" aria-hidden="true"></div>
       
       <div class="cover-decor cover-florals" aria-hidden="true"><img src="assets/aset_grafis_v2/tanaman_pojok_kuning.png" alt=""></div>
-      <div class="cover-decor cover-frame" aria-hidden="true"><img src="assets/aset_grafis_v2/bingkai_emas.png" alt=""></div>
       <div class="cover-content">
         <p class="eyebrow">The Wedding Of</p>
         <div class="ornament-line"><span></span> ✧ <span></span></div>
@@ -47,15 +46,17 @@
         </div>
         <p class="body-copy">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan kami. Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
         <div class="gold-divider"><span>✧</span></div>
-        <p class="couple-signature"><span class="couple-name">Ramadoni Khirtin, S.Tr. Inst.</span><i class="couple-separator">&amp;</i><span class="couple-name">drh. Aiza Annisa</span></p>
-        <div class="family-names" aria-label="Orang tua kedua mempelai">
-          <div class="family-person">
-            <p class="family-label">Putra dari</p>
-            <p class="family-parent">Akhiruddin<br>&amp; Kartina</p>
+        <div class="couple-profiles" aria-label="Identitas kedua mempelai">
+          <div class="couple-profile" id="profileRama">
+            <p class="profile-name">Ramadoni Khirtin, S.Tr. Inst.</p>
+            <p class="profile-label">Putra dari</p>
+            <p class="profile-parents">Akhiruddin &amp; Kartina</p>
           </div>
-          <div class="family-person">
-            <p class="family-label">Putri dari</p>
-            <p class="family-parent">Yon Efian<br>&amp; Nureda</p>
+          <span class="profile-ampersand">&amp;</span>
+          <div class="couple-profile" id="profileAiza">
+            <p class="profile-name">drh. Aiza Annisa</p>
+            <p class="profile-label">Putri dari</p>
+            <p class="profile-parents">Yon Efian &amp; Nureda</p>
           </div>
         </div>
         <p class="small-note">Dua hati, satu perjalanan, dan doa yang menyertai.</p>
@@ -118,7 +119,7 @@
         <div class="map-frame">
           <iframe id="eventMap" title="Peta lokasi resepsi" src="https://www.google.com/maps?q=-0.6631142,100.2847286&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
-        <p class="address" id="eventAddress">Abin PetCare<br>Jl. Sungai Abang Dalam No. 16,<br>Lubuk Alung, Kabupaten Padang Pariaman,<br>Sumatera Barat 25581.</p>
+        <p class="address" id="eventAddress">Abin PetCare<br>Jl. Raya Padang–Bukittinggi No. 16,<br>Lubuk Alung, Kabupaten Padang Pariaman,<br>Sumatera Barat 25581.</p>
         <a class="button button-outline" id="directionsLink" href="https://www.google.com/maps/dir/?api=1&destination=-0.6631142%2C100.2847286" target="_blank" rel="noopener">Petunjuk Arah <span>↗</span></a>
       </div>
     </section>
@@ -138,6 +139,7 @@
       <p class="footer-copy">Merupakan kebahagiaan bagi kami atas kehadiran dan doa restu Anda.</p>
       <p class="footer-date">29 Maret — 1 April 2027</p>
       <p class="footer-thanks">Terima kasih ♥</p>
+      <p class="footer-welcome">Kami tunggu kedatangan Anda.</p>
     </footer>
   </main>
   <script src="script.js"></script>
