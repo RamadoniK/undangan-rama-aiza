@@ -113,8 +113,8 @@ window.setInterval(updateCountdown, 1000);
 
 // Buku ucapan bersama Supabase. Isi URL dan anon key setelah proyek dibuat.
 (() => {
-  const SUPABASE_URL = "PASTE_SUPABASE_PROJECT_URL_HERE";
-  const SUPABASE_ANON_KEY = "PASTE_SUPABASE_ANON_KEY_HERE";
+  const SUPABASE_URL = "https://yjhalphaschegatyupqq.supabase.co";
+  const SUPABASE_ANON_KEY = "sb_publishable_OBOIQ6dj6g0Gv8moZXJezg_AT0KGr2g";
   const messagesBox = document.getElementById("guestMessages");
   const statusNode = document.getElementById("guestChatStatus");
   const form = document.getElementById("guestMessageForm");
@@ -135,10 +135,10 @@ window.setInterval(updateCountdown, 1000);
     bubble.className = "guest-message";
     const author = document.createElement("p");
     author.className = "guest-message-name";
-    author.textContent = item.name;
+    author.textContent = item.nama;
     const body = document.createElement("p");
     body.className = "guest-message-text";
-    body.textContent = item.message;
+    body.textContent = item.ucapan;
     const time = document.createElement("p");
     time.className = "guest-message-time";
     const date = new Date(item.created_at);
@@ -160,7 +160,7 @@ window.setInterval(updateCountdown, 1000);
   library.onload = async () => {
     const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
     async function loadMessages() {
-      const {data,error} = await client.from("guest_wishes").select("id,name,message,created_at").order("created_at",{ascending:true}).limit(100);
+      const {data,error} = await client.from("ucapan_tamu").select("id,nama,ucapan,created_at").order("created_at",{ascending:true}).limit(100);
       if (error) { showStatus("Ucapan belum dapat dimuat. Coba muat ulang halaman."); return; }
       messagesBox.querySelectorAll(".guest-message").forEach(node => node.remove());
       if (!data || data.length === 0) { showStatus("Belum ada ucapan. Jadilah yang pertama mengirim doa!"); return; }
@@ -168,27 +168,24 @@ window.setInterval(updateCountdown, 1000);
       messagesBox.scrollTop = messagesBox.scrollHeight;
     }
     await loadMessages();
-    client.channel("shared-guest-wishes")
-      .on("postgres_changes",{event:"INSERT",schema:"public",table:"guest_wishes"},payload => {
-        if (statusNode) statusNode.hidden = true;
-        addMessage(payload.new);
-        messagesBox.scrollTop = messagesBox.scrollHeight;
-      }).subscribe();
+    // Polling ringan untuk menampilkan ucapan baru dari kedua versi.
+    window.setInterval(loadMessages, 20000);
 
     form.addEventListener("submit", async event => {
       event.preventDefault();
-      const name = nameInput.value.trim().replace(/\\s+/g," ");
+      const name = nameInput.value.trim().replace(/\s+/g," ");
       const message = messageInput.value.trim();
       if (!name || !message || name.length > 50 || message.length > 500) return;
       sendButton.disabled = true;
       if (feedback) feedback.textContent = "Mengirim ucapan...";
-      const {error} = await client.from("guest_wishes").insert({name,message});
+      const {error} = await client.from("ucapan_tamu").insert({nama:name,ucapan:message});
       sendButton.disabled = false;
       if (error) {
         if (feedback) feedback.textContent = "Ucapan belum terkirim. Silakan coba lagi.";
         return;
       }
       form.reset();
+      await loadMessages();
       if (feedback) feedback.textContent = "Terima kasih, ucapan Anda berhasil dikirim.";
     });
   };
